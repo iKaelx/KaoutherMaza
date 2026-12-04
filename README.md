@@ -19,11 +19,11 @@
 
 > *"Like a butterfly, small things can change everything."*
 
-- 🌸 **Who I am:** `[EDIT: your role / what you study]`
-- 🔭 **Currently working on:** `[EDIT: project name]`
-- 🌱 **Currently learning:** `[EDIT: technology]`
-- 💬 **Ask me about:** `[EDIT: topics]`
-- ⚡ **Fun fact:** `[EDIT: e.g. I'd join the Butterfly Mansion in a heartbeat]`
+- 🌸 **Who I am:** `Maza Kaouther / Master 1 AI`
+- 🔭 **Currently working on:** `My Self`
+- 🌱 **Currently learning:** `understanding what i want`
+- 💬 **Ask me about:** `butterfly's`
+- ⚡ **Fun fact:** `i love butterfly's and Shinobu`
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
@@ -48,8 +48,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KaoutherMaza&show_icons=true&hide_border=true&bg_color=0d1230&title_color=7fd3ff&icon_color=a98bef&text_color=cfe4ff&ring_color=7fd3ff&border_radius=14" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaoutherMaza&layout=compact&hide_border=true&bg_color=0d1230&title_color=7fd3ff&text_color=cfe4ff&border_radius=14" alt="top languages"/>
+
+
 
 <img src="https://streak-stats.demolab.com/?user=KaoutherMaza&hide_border=true&background=0d1230&ring=7fd3ff&fire=ffb7d1&currStreakNum=cfe4ff&sideNums=cfe4ff&currStreakLabel=a98bef&sideLabels=7fd3ff&dates=8aa4d6&border_radius=14" alt="streak"/>
 
@@ -57,11 +57,7 @@
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
-## 🌙 Contribution snake
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/KaoutherMaza/KaoutherMaza/output/github-snake-dark.svg" alt="snake" width="100%"/>
 
 </div>
 
